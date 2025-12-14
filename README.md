@@ -23,7 +23,7 @@ We ran the **Decompression Protocol** against the **ARC-Challenge (AI2 Reasoning
 | Metric | Result | 
  | ----- | ----- | 
 | **Model** | Llama-3.2-3B-Instruct (4-bit) | 
-| **Hardware** | M2 Mac Mini (8GB+ RAM) | 
+| **Hardware** | M2 Mac Mini (16GB RAM) | 
 | **Baseline Accuracy (Zero-Shot)** | **53.75%** | 
 | **Decompressed Accuracy (System 2)** | **88.23%** | 
 | **Rescue Rate** | **74.5%** | 
